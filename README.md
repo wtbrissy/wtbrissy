@@ -14,12 +14,12 @@ My interests span **systems design, data engineering, applied AI, simulation and
 
 | Project | Engineering focus |
 | :--- | :--- |
-| [**EvidenceRAG**](https://github.com/wtbrissy/evidence-rag) | AI engineering — local evidence retrieval, BM25, source citations, retrieval evaluation and optional Ollama generation. |
-| [**MLBench**](https://github.com/wtbrissy/mlbench) | Machine learning — reproducible tabular classification benchmarks, fold-local preprocessing and held-out evaluation. |
-| [**DataGuard**](https://github.com/wtbrissy/dataguard) | Data engineering — declarative data contracts, quality validation, profiling and schema drift detection. |
-| [**RepoScope**](https://github.com/wtbrissy/reposcope) | Software engineering — AST-based dependency graphs, circular dependency detection, upstream impact analysis and interactive offline reports. |
+| [**EvidenceRAG**](https://github.com/wtbrissy/evidence-rag) | AI engineering — persistent SQLite corpus, hybrid lexical retrieval, traceable sources, evaluation and optional local API/LLM integration. |
+| [**MLBench**](https://github.com/wtbrissy/mlbench) | Machine learning — reproducible classification benchmarks with group-aware validation, fold-local preprocessing and holdout quality gates. |
+| [**DataGuard**](https://github.com/wtbrissy/dataguard) | Data engineering — streaming data contracts, value-free diagnostics, schema drift and standalone quality reports. |
+| [**RepoScope**](https://github.com/wtbrissy/reposcope) | Software engineering — AST dependency graphs, architecture policy enforcement, snapshot comparison and interactive upstream impact analysis. |
 
-Each project is an independent, experimental open-source Python package with runnable examples, automated tests and documented design trade-offs.
+Independent open-source Python packages with runnable demos, automated tests and versioned release workflows. See each project's documented operational scope and limitations.
 
 **Additional work:** [Climate Risk Studio](https://github.com/wtbrissy/climate-risk-studio) · [Personal DSW](https://github.com/wtbrissy/personal-dsw) · [SimWorld](https://github.com/wtbrissy/simworld-gossip-engine)
 
