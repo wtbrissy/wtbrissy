@@ -14,10 +14,14 @@ My interests span **systems design, data engineering, applied AI, simulation and
 
 | Project | Engineering focus |
 | :--- | :--- |
-| [Climate Risk Studio](https://github.com/wtbrissy/climate-risk-studio) | Local-first climate risk workspace with auditable scenario calculations, risk registers and structured data import/export. |
-| [Personal DSW](https://github.com/wtbrissy/personal-dsw) | Adaptive training decision engine integrating activity, recovery and planning data, with explainable recommendations. |
-| [SimWorld Gossip Engine](https://github.com/wtbrissy/simworld-gossip-engine) | Hybrid agent-based simulation combining rule-based state transitions, persistent memory and optional local language models. |
-| [Personal Publishing System](https://github.com/wtbrissy/wtbrissy.github.io) | Archived publishing platform with automated content ingestion, a static build pipeline and continuous deployment. |
+| [**EvidenceRAG**](https://github.com/wtbrissy/evidence-rag) | AI engineering — local evidence retrieval, BM25, source citations, retrieval evaluation and optional Ollama generation. |
+| [**MLBench**](https://github.com/wtbrissy/mlbench) | Machine learning — reproducible tabular classification benchmarks, fold-local preprocessing and held-out evaluation. |
+| [**DataGuard**](https://github.com/wtbrissy/dataguard) | Data engineering — declarative data contracts, quality validation, profiling and schema drift detection. |
+| [**RepoScope**](https://github.com/wtbrissy/reposcope) | Software engineering — AST-based dependency graphs, circular dependency detection, upstream impact analysis and interactive offline reports. |
+
+Each project is an independent, experimental open-source Python package with runnable examples, automated tests and documented design trade-offs.
+
+**Additional work:** [Climate Risk Studio](https://github.com/wtbrissy/climate-risk-studio) · [Personal DSW](https://github.com/wtbrissy/personal-dsw) · [SimWorld](https://github.com/wtbrissy/simworld-gossip-engine)
 
 ## Current focus
 
