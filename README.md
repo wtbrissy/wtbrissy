@@ -4,7 +4,7 @@
 
 Brisbane, Australia · [IRJ Press](https://www.irjpress.org) · [LinkedIn](https://www.linkedin.com/in/winstonliang/)
 
-**PhD in Chemistry** · **M.S. in Computer Science, Georgia Institute of Technology (OMSCS)** — Machine Learning specialization.
+**PhD in Chemistry** · **M.S. in Computer Science, Georgia Institute of Technology** — Machine Learning specialization.
 
 I build practical software for complex real-world problems, combining scientific research, computer science and systems thinking.
 
