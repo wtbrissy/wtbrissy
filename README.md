@@ -20,8 +20,8 @@ When a shot works, I package how it was made so the next film can start from the
 | Skill | What it does |
 | --- | --- |
 | **Direct cinematic shots** | Plans camera moves, matches cuts and reframes for vertical viewing |
-| **Light low-poly scenes** | Shapes light and colour so the subject reads at a glance |
-| **Cinematic miniature** | Pulls focus and grades a scene so it feels like a tiny real place |
+| **2D people in 3D sets** | Shadows, reflections and light that make flat characters belong. *In progress* |
+| **Realistic retro streets** | Modelling and lighting for a 1950s neighbourhood. *In progress* |
 
 The library is private while it grows.
 
